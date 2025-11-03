@@ -13,7 +13,7 @@ public class OutputView {
 
 
     public void printPurchaseLottoList(LottoGenerator lottoGenerator){
-        List<Lotto> lottoNumbers = lottoGenerator.getLottoList();
+        List<Lotto> lottoNumbers = lottoGenerator.getLottoNumbers();
         System.out.println("\n" + lottoNumbers.size() + LOTTO_PURCHASE_COUNT_MESSAGE);
         for(Lotto lotto : lottoNumbers){
             System.out.println(lotto.toString());

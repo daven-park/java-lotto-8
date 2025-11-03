@@ -21,7 +21,7 @@ public class LottoController {
     public void run(){
         int price = inputView.readPurchasePrice();
         LottoGenerator lottoGenerator = new LottoGenerator(price / 1000);
-        List<Lotto> lottoNumbers = lottoGenerator.getLottoList();
+        List<Lotto> lottoNumbers = lottoGenerator.getLottoNumbers();
 
         outputView.printPurchaseLottoList(lottoGenerator);
 
